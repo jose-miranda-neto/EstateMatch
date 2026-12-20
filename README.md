@@ -8,7 +8,7 @@ EstateMatch is a mobile application that uses a web-scraper to find Real Estate,
 AI, and display it to the user based on their preferences using a Tinder type design, making
 it easier to search and find your ideal property match.
 ## Development Notes
-Update
+Update  
 This section documents recent development
 updates and improvements to Clusters-Features.
 ## Documentation
